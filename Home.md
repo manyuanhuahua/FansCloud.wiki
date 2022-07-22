@@ -2,7 +2,8 @@ Welcome to my fullstack website wiki!
 
 Database Schema: ![](https://github.com/manyuanhuahua/AA-fullstackProject1/blob/main/schema.png)
 
-Redux State Shape
+Redux State Shape:
+
 `store = {
     session: {},
     songDetail: {
