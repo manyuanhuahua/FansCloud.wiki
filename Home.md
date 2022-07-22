@@ -1,4 +1,4 @@
-Welcome to the AA-fullstackProject1 wiki!
+Welcome to my fullstack website wiki!
 
 Database Schema: ![](https://github.com/manyuanhuahua/AA-fullstackProject1/blob/main/schema.png)
 
