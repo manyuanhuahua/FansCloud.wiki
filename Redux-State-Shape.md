@@ -1,0 +1,87 @@
+`store={
+   sessiong:{
+     user:{
+       email,
+       firstName,
+       id,
+       isArtist,
+       lastName,
+       username
+     },
+   albums: {
+    albums:[{
+          id,
+          userId,
+          title,
+          description,
+          createdAt,
+          updatedAt,
+          previewImage
+        }
+      }]
+    album:{
+      id,
+      userId,
+      title,
+      description,
+      createdAt,
+      updatedAt,
+      previewImage,
+      Artist: {
+        id,
+        username,
+        previewImage
+      },
+      Songs: [
+        {
+          id,
+          userId,
+          albumId,
+          title,
+          description,
+          url,
+          createdAt,
+          updatedAt,
+          previewImage
+        }
+      ]
+    }
+    }
+  },
+   songs:{
+     songs": [
+        {
+          id,
+          userId,
+          albumId,
+          title,
+          description,
+          url,
+          createdAt,
+          updatedAt,
+          previewImage
+        }
+      ],
+    song:{
+      id,
+      userId,
+      albumId,
+      title,
+      description,
+      url,
+      createdAt,
+      updatedAt,
+      previewImage,
+      Artist: {
+        id,
+        username,
+        previewImage
+      },
+      Album: {
+        id,
+        title,
+        previewImage
+      }
+    }
+  }
+}`
