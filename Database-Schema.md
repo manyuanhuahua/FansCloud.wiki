@@ -1,0 +1,1 @@
+![Alt text](https://github.com/manyuanhuahua/AA-fullstackProject1/blob/main/schema.png)
