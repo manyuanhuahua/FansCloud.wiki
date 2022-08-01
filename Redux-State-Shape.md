@@ -1,4 +1,4 @@
-store={
+  store={
    sessiong:{
      user:{
        email,
